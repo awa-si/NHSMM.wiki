@@ -25,6 +25,6 @@ Neural | Shared neural base class
 ├── data.py
 └── encoder.py
 
-</code></pre><hr><h2>References</h2><ul><li><p>Rabiner, L. R. (1989). <em>A Tutorial on Hidden Markov Models</em></p></li><li><p>Yu, S. (2010). <em>Hidden Semi‑Markov Models</em></p></li><li><p>Johnson et al. (2016). <em>Bayesian Nonparametric HSMMs</em></p></li><li><p>Kingma &amp; Welling (2014). <em>Auto‑Encoding Variational Bayes</em></p></li></ul><hr><h2>License</h2><p>Specify the license here (e.g. MIT, Apache 2.0).</p><hr><h2>Contributions</h2><p>Contributions are welcome.</p><p>Please open issues or pull requests for:</p><ul><li><p>Bug reports</p></li><li><p>Feature requests</p></li><li><p>Performance improvements</p></li><li><p>Additional inference backends</p></li></ul></body></html><!--EndFragment-->
+</code></pre><hr><h2>References</h2><ul><li><p>Rabiner, L. R. (1989). <em>A Tutorial on Hidden Markov Models</em></p></li><li><p>Yu, S. (2010). <em>Hidden Semi‑Markov Models</em></p></li><li><p>Johnson et al. (2016). <em>Bayesian Nonparametric HSMMs</em></p></li><li><p>Kingma &amp; Welling (2014). <em>Auto‑Encoding Variational Bayes</em></p></li></ul><hr><h2>License</h2>Apache 2.0</p><hr><h2>Contributions</h2><p>Contributions are welcome.</p><p>Please open issues or pull requests for:</p><ul><li><p>Bug reports</p></li><li><p>Feature requests</p></li><li><p>Performance improvements</p></li><li><p>Additional inference backends</p></li></ul></body></html><!--EndFragment-->
 </body>
 </html>
